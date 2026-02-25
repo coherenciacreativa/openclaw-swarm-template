@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": "feat-custom-templates",
+      "title": "Custom templates for agency customer",
+      "status": "running",
+      "branch": "feat/custom-templates",
+      "pr": null,
+      "ci": "pending",
+      "retries": 0,
+      "maxRetries": 3,
+      "updatedAt": "2026-02-24T20:00:00Z",
+      "note": "Waiting for CI + reviewer checks"
+    }
+  ]
+}

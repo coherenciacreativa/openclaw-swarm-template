@@ -1,0 +1,14 @@
+{
+  "overrides": {
+    "val-001": {
+      "taskType": "ops",
+      "approvedBy": "Mantis",
+      "approvedAt": "2026-02-25T12:07:38Z"
+    },
+    "val-002": {
+      "taskType": "docs",
+      "approvedBy": "Mantis",
+      "approvedAt": "2026-02-25T12:08:06Z"
+    }
+  }
+}

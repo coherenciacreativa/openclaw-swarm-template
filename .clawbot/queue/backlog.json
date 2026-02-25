@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "prod-001",
+      "title": "Context-aware prompt compiler",
+      "priority": "high",
+      "status": "ready",
+      "source": "production-grade-plan",
+      "acceptance": [
+        "Build prompt from task + business context + constraints",
+        "Emit deterministic markdown prompt file",
+        "Include done checklist and risk notes"
+      ]
+    },
+    {
+      "id": "prod-002",
+      "title": "Automated triage queue updater",
+      "priority": "high",
+      "status": "ready",
+      "source": "production-grade-plan",
+      "acceptance": [
+        "Read checker + supervisor + backlog",
+        "Promote top actionable tasks",
+        "Mark blocked tasks with owner/ETA requirements"
+      ]
+    },
+    {
+      "id": "prod-003",
+      "title": "Cycle heartbeat artifact automation",
+      "priority": "high",
+      "status": "in-progress",
+      "source": "production-grade-plan",
+      "workerCommand": ".clawbot/workers/prod-003.sh",
+      "acceptance": [
+        "Generate .clawbot/queue/cycle-heartbeat.json",
+        "Commit artifact via isolated worker",
+        "Leave execution logs in .clawbot/logs"
+      ]
+    },
+    {
+      "id": "prod-004",
+      "title": "General improvement task",
+      "priority": "high",
+      "status": "cancelled",
+      "source": "v5-test"
+    },
+    {
+      "id": "val-001",
+      "title": "Validation run worker execution test",
+      "priority": "high",
+      "status": "ready",
+      "source": "v12-validation",
+      "taskType": "ops",
+      "workerCommand": ".clawbot/workers/val-001.sh",
+      "acceptance": [
+        "Worker executes in isolated worktree",
+        "Creates JSON artifact",
+        "Commits change"
+      ]
+    },
+    {
+      "id": "val-002",
+      "title": "Validation run reporting artifact test",
+      "priority": "high",
+      "status": "ready",
+      "source": "v12-validation",
+      "taskType": "docs",
+      "workerCommand": ".clawbot/workers/val-002.sh",
+      "acceptance": [
+        "Worker executes in isolated worktree",
+        "Creates markdown artifact",
+        "Commits change"
+      ]
+    }
+  ]
+}

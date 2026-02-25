@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-02-25T12:43:02Z",
+  "repoKey": "openclaw-swarm-starter",
+  "repoPath": "/Users/alejandrogomez/.openclaw-lakshmi/workspace",
+  "riskProfile": "medium",
+  "globalContext": {
+    "version": 1,
+    "updatedAt": "2026-02-25T12:20:00Z",
+    "portfolio": {
+      "owner": "Alejandro",
+      "mission": "Operate a one-person AI-native company with high security and fast reliable delivery",
+      "principles": [
+        "security-first",
+        "small verifiable commits",
+        "clear ownership and ETA for blockers",
+        "measure quality and cost continuously"
+      ]
+    },
+    "sharedPolicies": {
+      "defaultUpdateCadenceMinutes": 15,
+      "requireEscalationForStalls": true,
+      "requireReleaseReadinessBeforeMergeWindow": true
+    }
+  },
+  "repoContext": {
+    "version": 1,
+    "updatedAt": "2026-02-25T04:00:00Z",
+    "product": {
+      "name": "openclaw-swarm-starter",
+      "stage": "early",
+      "goals": [
+        "Reliable autonomous agent orchestration",
+        "Fast shipping with quality gates",
+        "Operator trust via clear status and escalation"
+      ]
+    },
+    "constraints": {
+      "security": [
+        "Never expose credentials",
+        "Least-privilege for automations"
+      ],
+      "delivery": [
+        "Small verifiable commits",
+        "Escalate stalls quickly"
+      ]
+    },
+    "qualityGates": {
+      "requiresPr": true,
+      "requiresCi": true,
+      "requiresDoneChecklist": true
+    },
+    "preferences": {
+      "updateCadenceMinutes": 15,
+      "milestoneUpdates": true,
+      "language": "es"
+    }
+  },
+  "taskContext": {
+    "id": "prod-001",
+    "title": "Context-aware prompt compiler",
+    "status": "done",
+    "branch": "feat/prod-context-prompt-compiler",
+    "pr": null,
+    "ci": "unknown",
+    "retries": 2,
+    "maxRetries": 3,
+    "updatedAt": "2026-02-25T07:04:00Z",
+    "note": "Done: prompt compiler now supports --print-json and deterministic metadata output for automation hooks.",
+    "idleCycles": 2,
+    "owner": "Mantis",
+    "eta": "2026-02-25T07:20:00Z"
+  },
+  "selectionReason": {
+    "repoFromArg": false,
+    "repoFromTask": false,
+    "usedDefaultRepo": true
+  }
+}

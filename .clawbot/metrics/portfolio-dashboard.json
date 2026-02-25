@@ -1,0 +1,35 @@
+{
+  "updatedAt": "2026-02-25T13:19:37Z",
+  "repos": [
+    {
+      "repoKey": "openclaw-swarm-starter",
+      "path": "/Users/alejandrogomez/.openclaw-lakshmi/workspace",
+      "riskProfile": "medium",
+      "ok": true,
+      "total": 10,
+      "running": 0,
+      "blocked": 0,
+      "done": 9
+    },
+    {
+      "repoKey": "bhakti-whatsapp",
+      "path": "/Users/alejandrogomez/bhakti-whatsapp",
+      "riskProfile": "high",
+      "ok": true,
+      "total": 11,
+      "running": 1,
+      "blocked": 0,
+      "done": 9
+    },
+    {
+      "repoKey": "reels-repurpose-pipeline",
+      "path": "/Users/alejandrogomez/Projects/reels_repurpose_pipeline",
+      "riskProfile": "medium",
+      "ok": true,
+      "total": 11,
+      "running": 1,
+      "blocked": 0,
+      "done": 9
+    }
+  ]
+}

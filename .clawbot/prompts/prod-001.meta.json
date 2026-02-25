@@ -1,0 +1,14 @@
+{
+  "acceptanceCriteriaSource": "queue/backlog.json",
+  "buildSignature": "50dc6b14977bebc0e0ba439dc1a039fc968d4b72b917ccec843e495456a4f5f3",
+  "generatedAt": "2026-02-25T10:30:40Z",
+  "metadataPath": ".clawbot/prompts/prod-001.meta.json",
+  "outputPath": ".clawbot/prompts/prod-001.md",
+  "sourceFiles": [
+    ".clawbot/active-tasks.json",
+    ".clawbot/queue/backlog.json",
+    ".clawbot/context/business-context.json",
+    ".clawbot/done-checklist.md"
+  ],
+  "taskId": "prod-001"
+}

@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "staleMinutes": 120,
+  "maxCommentsPerRun": 5,
+  "cooldownHours": 24,
+  "dryRun": false
+}

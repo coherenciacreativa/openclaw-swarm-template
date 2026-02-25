@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2026-02-25T00:00:00Z",
+  "portfolio": {
+    "owner": "YOUR_NAME",
+    "mission": "Operate an AI-native one-person team",
+    "principles": [
+      "security-first",
+      "small verifiable commits",
+      "clear ownership and ETA for blockers",
+      "measure quality and cost continuously"
+    ]
+  },
+  "sharedPolicies": {
+    "defaultUpdateCadenceMinutes": 15,
+    "requireEscalationForStalls": true,
+    "requireReleaseReadinessBeforeMergeWindow": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "stallWindowMinutes": 15,
+  "maxIdleCyclesBeforeBlock": 2,
+  "maxRetries": 3,
+  "escalation": {
+    "requireOwnerAndEtaOnBlock": true,
+    "emitEscalationFile": true,
+    "escalationFile": ".clawbot/escalations.md"
+  }
+}

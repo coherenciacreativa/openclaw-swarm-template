@@ -1,0 +1,88 @@
+{
+  "updatedAt": "2026-02-25T13:22:09Z",
+  "totalOpenPrs": 6,
+  "totalMergeReadyPrs": 0,
+  "repos": [
+    {
+      "repoKey": "openclaw-swarm-starter",
+      "repo": "coherenciacreativa/openclaw-swarm-starter",
+      "ok": true,
+      "openCount": 3,
+      "mergeReadyCount": 0,
+      "items": [
+        {
+          "number": 3,
+          "title": "val-002: automated worker output",
+          "url": "https://github.com/coherenciacreativa/openclaw-swarm-starter/pull/3",
+          "draft": false,
+          "reviewDecision": "",
+          "ci": "unknown",
+          "mergeReady": false
+        },
+        {
+          "number": 2,
+          "title": "val-001: automated worker output",
+          "url": "https://github.com/coherenciacreativa/openclaw-swarm-starter/pull/2",
+          "draft": false,
+          "reviewDecision": "",
+          "ci": "unknown",
+          "mergeReady": false
+        },
+        {
+          "number": 1,
+          "title": "prod-003: automated worker output",
+          "url": "https://github.com/coherenciacreativa/openclaw-swarm-starter/pull/1",
+          "draft": false,
+          "reviewDecision": "",
+          "ci": "unknown",
+          "mergeReady": false
+        }
+      ]
+    },
+    {
+      "repoKey": "bhakti-whatsapp",
+      "repo": "coherenciacreativa/bhakti-whatsapp",
+      "ok": true,
+      "openCount": 2,
+      "mergeReadyCount": 0,
+      "items": [
+        {
+          "number": 18,
+          "title": "chore: activate .clawbot swarm baseline (v16.2)",
+          "url": "https://github.com/coherenciacreativa/bhakti-whatsapp/pull/18",
+          "draft": false,
+          "reviewDecision": "",
+          "ci": "passing",
+          "mergeReady": false
+        },
+        {
+          "number": 16,
+          "title": "Add links-fallback scheduled workflow",
+          "url": "https://github.com/coherenciacreativa/bhakti-whatsapp/pull/16",
+          "draft": false,
+          "reviewDecision": "",
+          "ci": "failing",
+          "mergeReady": false
+        }
+      ]
+    },
+    {
+      "repoKey": "reels-repurpose-pipeline",
+      "repo": "coherenciacreativa/reels_repurpose_pipeline",
+      "ok": true,
+      "openCount": 1,
+      "mergeReadyCount": 0,
+      "items": [
+        {
+          "number": 1,
+          "title": "chore: activate .clawbot swarm baseline (v16.2)",
+          "url": "https://github.com/coherenciacreativa/reels_repurpose_pipeline/pull/1",
+          "draft": false,
+          "reviewDecision": "",
+          "ci": "unknown",
+          "mergeReady": false
+        }
+      ]
+    }
+  ]
+}

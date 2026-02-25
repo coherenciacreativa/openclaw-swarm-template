@@ -1,0 +1,11 @@
+{
+  "defaultRepo": "your-repo",
+  "repos": {
+    "your-repo": {
+      "path": "/ABSOLUTE/PATH/TO/YOUR/REPO",
+      "contextFile": "/ABSOLUTE/PATH/TO/YOUR/REPO/.clawbot/context/business-context.json",
+      "riskProfile": "medium",
+      "notes": "Replace with your repository details"
+    }
+  }
+}

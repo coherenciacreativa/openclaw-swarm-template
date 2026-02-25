@@ -1,0 +1,32 @@
+{
+  "updatedAt": "2026-02-25T13:35:33Z",
+  "recommendations": {
+    "default": {
+      "avgScore": 98.3,
+      "avgRetries": 0.17,
+      "recommendedModelHint": "codex-fast",
+      "sampleSize": 6
+    },
+    "backend": {
+      "avgScore": 80.0,
+      "avgRetries": 2.0,
+      "recommendedModelHint": "codex",
+      "sampleSize": 1
+    },
+    "triage": {
+      "avgScore": 80.0,
+      "avgRetries": 2.0,
+      "recommendedModelHint": "codex",
+      "sampleSize": 1
+    },
+    "ops": {
+      "avgScore": 100.0,
+      "avgRetries": 0.0,
+      "recommendedModelHint": "codex-fast",
+      "sampleSize": 1
+    }
+  },
+  "autoTunedRouteTypes": [
+    "default"
+  ]
+}

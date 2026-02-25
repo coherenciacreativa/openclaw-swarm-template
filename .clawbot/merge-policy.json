@@ -1,0 +1,7 @@
+{
+  "requireCiPassing": true,
+  "requireNonDraftPr": true,
+  "requireApprovedReviewCount": 1,
+  "allowAutoMerge": false,
+  "notifyOnly": true
+}

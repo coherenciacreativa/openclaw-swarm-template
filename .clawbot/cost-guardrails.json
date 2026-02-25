@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "monthlyBudgetUsd": 120,
+  "warningThresholdUsd": 90,
+  "hardStopThresholdUsd": 120,
+  "defaultEstimatedCostPerTaskUsd": 1.5,
+  "taskTypeEstimateUsd": {
+    "ops": 0.5,
+    "backend": 2.0,
+    "triage": 1.0,
+    "docs": 0.5
+  }
+}

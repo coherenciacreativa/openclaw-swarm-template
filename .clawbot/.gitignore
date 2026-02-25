@@ -1,0 +1,4 @@
+logs/
+worktrees/
+queue/approval-callbacks.jsonl
+queue/approval-callback-results.jsonl

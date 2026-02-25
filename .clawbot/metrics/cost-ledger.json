@@ -1,0 +1,21 @@
+{
+  "months": {
+    "2026-02": {
+      "spentUsd": 3.0,
+      "events": [
+        {
+          "ts": "2026-02-25T12:08:06Z",
+          "taskType": "default",
+          "amountUsd": 1.5,
+          "mode": "reserve"
+        },
+        {
+          "ts": "2026-02-25T12:09:07Z",
+          "taskType": "default",
+          "amountUsd": 1.5,
+          "mode": "reserve"
+        }
+      ]
+    }
+  }
+}

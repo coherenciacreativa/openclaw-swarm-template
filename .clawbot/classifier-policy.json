@@ -1,0 +1,10 @@
+{
+  "minConfidenceForAutoRoute": 0.65,
+  "fallbackTaskType": "default",
+  "keywords": {
+    "triage": ["triage", "queue", "priorit", "backlog"],
+    "backend": ["prompt", "compiler", "api", "logic", "backend"],
+    "docs": ["summary", "docs", "document", "report"],
+    "ops": ["ops", "heartbeat", "monitor", "supervisor", "cron"]
+  }
+}

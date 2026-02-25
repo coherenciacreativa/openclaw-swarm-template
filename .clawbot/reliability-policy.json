@@ -1,0 +1,7 @@
+{
+  "maxRetries": 5,
+  "baseBackoffSeconds": 30,
+  "maxBackoffSeconds": 1800,
+  "dlqPath": ".clawbot/queue/dlq.jsonl",
+  "incidentPath": ".clawbot/metrics/incident-latest.md"
+}

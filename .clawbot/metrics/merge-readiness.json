@@ -1,0 +1,58 @@
+{
+  "updatedAt": "2026-02-25T13:35:36Z",
+  "policy": {
+    "requireCiPassing": true,
+    "requireNonDraftPr": true,
+    "requireApprovedReviewCount": 1,
+    "allowAutoMerge": false,
+    "notifyOnly": true
+  },
+  "items": [
+    {
+      "taskId": "prod-003",
+      "pr": 1,
+      "url": "https://github.com/coherenciacreativa/openclaw-swarm-starter/pull/1",
+      "title": "prod-003: automated worker output",
+      "state": "OPEN",
+      "ci": "unknown",
+      "reviewDecision": "",
+      "checks": {
+        "nonDraft": true,
+        "ciPassing": false,
+        "reviewApproved": false
+      },
+      "readyToMerge": false
+    },
+    {
+      "taskId": "val-001",
+      "pr": 2,
+      "url": "https://github.com/coherenciacreativa/openclaw-swarm-starter/pull/2",
+      "title": "val-001: automated worker output",
+      "state": "OPEN",
+      "ci": "unknown",
+      "reviewDecision": "",
+      "checks": {
+        "nonDraft": true,
+        "ciPassing": false,
+        "reviewApproved": false
+      },
+      "readyToMerge": false
+    },
+    {
+      "taskId": "val-002",
+      "pr": 3,
+      "url": "https://github.com/coherenciacreativa/openclaw-swarm-starter/pull/3",
+      "title": "val-002: automated worker output",
+      "state": "OPEN",
+      "ci": "unknown",
+      "reviewDecision": "",
+      "checks": {
+        "nonDraft": true,
+        "ciPassing": false,
+        "reviewApproved": false
+      },
+      "readyToMerge": false
+    }
+  ],
+  "readyCount": 0
+}

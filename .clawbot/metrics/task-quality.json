@@ -1,0 +1,86 @@
+{
+  "updatedAt": "2026-02-25T13:35:33Z",
+  "averageScore": 95.0,
+  "tasks": [
+    {
+      "id": "pilot-001",
+      "status": "done",
+      "score": 100,
+      "band": "A",
+      "retries": 0,
+      "ci": "unknown"
+    },
+    {
+      "id": "pilot-002",
+      "status": "done",
+      "score": 90,
+      "band": "A",
+      "retries": 1,
+      "ci": "unknown"
+    },
+    {
+      "id": "robust-001",
+      "status": "done",
+      "score": 100,
+      "band": "A",
+      "retries": 0,
+      "ci": "pending"
+    },
+    {
+      "id": "robust-002",
+      "status": "done",
+      "score": 100,
+      "band": "A",
+      "retries": 0,
+      "ci": "unknown"
+    },
+    {
+      "id": "prod-001",
+      "status": "done",
+      "score": 80,
+      "band": "B",
+      "retries": 2,
+      "ci": "unknown"
+    },
+    {
+      "id": "prod-002",
+      "status": "done",
+      "score": 80,
+      "band": "B",
+      "retries": 2,
+      "ci": "unknown"
+    },
+    {
+      "id": "prod-003",
+      "status": "done",
+      "score": 100,
+      "band": "A",
+      "retries": 0,
+      "ci": "pending"
+    },
+    {
+      "id": "prod-004",
+      "status": "cancelled",
+      "score": 100,
+      "band": "A",
+      "retries": 0,
+      "ci": "pending"
+    },
+    {
+      "id": "val-001",
+      "status": "done",
+      "score": 100,
+      "band": "A",
+      "retries": 0,
+      "ci": "pending"
+    },
+    {
+      "id": "val-002",
+      "status": "done",
+      "score": 100,
+      "band": "A",
+      "retries": 0,
+      "ci": "pending"
+    }
+  ]
+}

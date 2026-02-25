@@ -1,0 +1,33 @@
+{
+  "default": {
+    "workerCommand": "echo 'No worker command configured for this task type'",
+    "modelHint": "codex",
+    "reason": "safe-default"
+  },
+  "routes": {
+    "ops": {
+      "workerCommand": ".clawbot/workers/prod-003.sh",
+      "modelHint": "codex-fast",
+      "reason": "deterministic ops automation"
+    },
+    "backend": {
+      "workerCommand": "python3 .clawbot/build-prompt.py {taskId}",
+      "modelHint": "codex-strong",
+      "reason": "logic-heavy and deterministic"
+    },
+    "triage": {
+      "workerCommand": "python3 .clawbot/update-triage.py",
+      "modelHint": "codex-fast",
+      "reason": "structured queue transformation"
+    },
+    "docs": {
+      "workerCommand": "python3 .clawbot/render-telegram-summary.py",
+      "modelHint": "codex-fast",
+      "reason": "text formatting and reporting"
+    },
+    "default": {
+      "modelHint": "codex-fast",
+      "autoTunedAt": "2026-02-25T13:35:33Z"
+    }
+  }
+}
